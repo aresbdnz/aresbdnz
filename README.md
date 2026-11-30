@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Bedirhan (`aresbdnz`)
 
-<!--
-**aresbdnz/aresbdnz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer focused on **AI/LLM tooling**, **automation & CLI utilities**, and **TypeScript / Python** engineering.
 
-Here are some ideas to get you started:
+## What I Work On
+- **AI & LLM Developer Tools** — prompt workflows, token/context utilities, agent tooling, and evaluation scripts
+- **Automation & CLI Tools** — lightweight, zero-dependency developer utilities for daily workflows
+- **Web & Full-Stack** — TypeScript, Node.js, modern web apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- **Languages:** TypeScript, JavaScript, Python
+- **Runtime & Tooling:** Node.js, Git, GitHub Actions, REST APIs
+- **Focus Areas:** Open-source developer tools, automation scripts, AI integrations
+
+## Open Source
+Building practical, well-tested MIT-licensed tools and contributing bug fixes, tests, and documentation to active open-source projects.
